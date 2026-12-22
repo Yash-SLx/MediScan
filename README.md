@@ -133,39 +133,7 @@ MediScan/
 5. Scan the QR code using the application.
 6. Retrieve medicine information from Firestore.
 7. Display the medicine details.
-
----
-
-## 🚀 Installation
-
-### Prerequisites
-
-- Android Studio
-- JDK 11
-- Android SDK 35
-- Firebase project
-- Android device or emulator
-
-### Step 1: Clone the repository
-
-```bash
-git clone https://github.com/Yash-SLx/MediScan.git
-```
-
-### Step 2: Open in Android Studio
-
-Open the project directory in Android Studio.
-
-### Step 3: Configure Firebase
-
-Connect your own Firebase project and add its
-`google-services.json` file inside the `app/` folder.
-
-### Step 4: Build the application
-
-Sync Gradle and run the application on an
-Android device or emulator.
-
+   
 ---
 
 ## 🔮 Future Scope
@@ -205,6 +173,8 @@ Always consult a qualified healthcare professional.
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:yashsonawane586@gmail.com)
 
 ---
+
+[View Project](https://github.com/Yash-SLx/MediScan)
 
 ### 💊 MediScan
 **Scan • Identify • Inform**
